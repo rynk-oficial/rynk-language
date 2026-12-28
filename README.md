@@ -1,5 +1,4 @@
-<img src="rynk-logo.png" alt="Logo de RYNK" width="160">
-# RYNK
+# <img src="rynk-logo.png" alt="Logo de RYNK" width="160"> RYNK
 
 RYNK es un lenguaje de programación propio, con sintaxis sencilla inspirada en Python, pensado para principiantes. **No es Python.** Los archivos usan la extensión `.rk`. Versión documentada: **0.3.0**.
 
